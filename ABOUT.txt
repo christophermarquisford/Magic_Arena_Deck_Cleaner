@@ -1,0 +1,12 @@
+The goal of this program is to strip expansion tags from Magic Arena decklists and consolidate duplicate entries.  This allows a deck list to not look for specific version of cards that may not be in a collection and instead get any version of a card that is already in the player's library when uploading a decklist.
+
+Code was generated via AI prompts using Chat GPT, Microsoft Copilot, and Grok.  I generated the initial code in Chat GPT and used Copilot and Grok to review and update the code.  I then tested the code and provided my feedback, especially in regards to specific elements.
+
+Elements I wanted to make sure were included:
+	Error feedback for a null string input
+	Basic UI QoL including default dark mode (& toggle), padding, retaining element ratios when resizing, etc
+	Handling the optional inclusion of sideboards
+
+I have not used tkinter before, so this was also an opportunity to become more familiar with that module.
+
+It took an afternoon to complete (a few hours with lots of breaks), which would likely be faster in the future, as I become more familiar with specific prompts, or if I start with pre-existing code that needs to be modified, as opposed to having AI generate a first draft of the code.
